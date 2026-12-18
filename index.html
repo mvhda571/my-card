@@ -3,15 +3,49 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Card — Muslima</title>
+  <title>Bosh sahifa — Muslima</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="card">
-    <img src="avatar.svg" alt="Muslima rasmi">
-    <h2>Sunnatova Muslima</h2>
-    <p>Men Toshkentdagi CoddyCamp IT akademiyasida frontend dasturlashni o'rganyapman.</p>
-    <p>HTML, CSS, JavaScript va React bilan saytlar yasashni yaxshi ko'raman.</p>
-  </div>
+  <header class="nav">
+    <a class="logo" href="index.html">Muslima<span>.</span></a>
+    <nav>
+      <a href="index.html" class="active">Bosh sahifa</a>
+      <a href="projects.html">Loyihalarim</a>
+      <a href="skills.html">Ko'nikmalarim</a>
+      <a href="contact.html">Aloqa</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="tag">Demo Day loyihasi</p>
+      <h1>Certificate-demo</h1>
+      <p class="lead">O'zbekistondagi o'quvchilar uchun sertifikat imtihonlariga (IELTS, SAT, milliy sertifikat) tayyorlanish platformasi — AI ustoz bilan.</p>
+      <a class="btn" href="projects.html">Loyihalarimni ko'rish</a>
+    </section>
+
+    <section class="grid">
+      <div class="box">
+        <h3>Muammo</h3>
+        <p>Ko'p o'quvchilar sertifikat imtihonlariga tayyorlanishda qimmat kurslarga pul to'lashga majbur. Savollariga tez va tushunarli javob beradigan ustoz har doim yonida bo'lmaydi.</p>
+      </div>
+      <div class="box">
+        <h3>Yechim</h3>
+        <p>Certificate-demo test mashqlari va AI ustozni bir joyga jamlaydi: o'quvchi istalgan savolini yozadi va to'liq, tushunarli izoh oladi. Kuniga 10 ta savol bepul.</p>
+      </div>
+      <div class="box">
+        <h3>Kim uchun?</h3>
+        <p>IELTS, SAT va milliy sertifikatga tayyorlanayotgan maktab o'quvchilari, abituriyentlar va talabalar uchun.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <img src="avatar.svg" alt="Muslima rasmi">
+      <h2>Sunnatova Muslima</h2>
+      <p>Men Toshkentdagi CoddyCamp IT akademiyasida frontend dasturlashni o'rganyapman.</p>
+      <p>HTML, CSS, JavaScript va React bilan saytlar yasashni yaxshi ko'raman.</p>
+    </section>
+  </main>
+  <footer>© 2026 Sunnatova Muslima · CoddyCamp Demo Day</footer>
 </body>
 </html>
