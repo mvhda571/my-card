@@ -8,3 +8,6 @@ Bu loyiha HTML va CSS'da yozilgan shaxsiy kartochka sayti: unda rasmim, ismim va
 - `index.html` — sahifa tuzilishi (rasm, `h2` sarlavha, 2 ta `p`)
 - `style.css` — dizayn (fon, padding, markazlash)
 - `avatar.svg` — kartochkadagi rasm
+
+## Sayt
+Jonli versiya: https://my-card-muslima.vercel.app
