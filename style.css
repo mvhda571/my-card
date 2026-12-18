@@ -1,0 +1,52 @@
+/*
+  Men o'zgartirgan 3 ta qator (F12 -> Styles'da sinab ko'rib, keyin shu yerga yozdim):
+  1) Asosiy rang:  #ff4f28 (to'q sariq)  ->  #6c5ce7 (binafsha)
+     body background va .card img border'da
+  2) Gap (oraliq): kartochkalar orasiga body'da gap: 24px qo'shdim,
+     kartochka ichidagi matnlar orasi .card p margin-bottom: 8px -> 16px
+  3) Padding: .card padding: 32px -> 48px
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #8e7cf0, #6c5ce7);
+  gap: 24px;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  width: 340px;
+  padding: 48px;
+  background: #ffffff;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #6c5ce7;
+  margin-bottom: 16px;
+}
+
+.card h2 {
+  color: #041c34;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #555555;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
